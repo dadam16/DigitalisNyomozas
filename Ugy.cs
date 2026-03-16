@@ -12,11 +12,11 @@ public class Ugy
 	private int azonosito;
 	private string cim;
 	private string leiras;
-	private Ugy_Allapot allapot;
+	private Ugyallapot allapot;
 	private Szemelyek szemelyek;
 	private Bizonyitek bizonyitek;
 
-	public Ugy(int azonosito, string cim, string leiras, Ugy_Allapot allapot, Szemelyek szemelyek, Bizonyitek bizonyitek)
+	public Ugy(int azonosito, string cim, string leiras, Ugyallapot allapot, Szemelyek szemelyek, Bizonyitek bizonyitek)
 	{
 		this.azonosito = azonosito;
 		this.cim = cim;
